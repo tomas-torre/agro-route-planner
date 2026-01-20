@@ -1,119 +1,67 @@
-﻿Data;Manhã;Tarde;KM_Estimado
-12/01/2026;Cooperado 6;Cooperado 3;2.98
-13/01/2026;Cooperado 10;Cooperado 24;20.07
-14/01/2026;Cooperado 12;Cooperado 30;30.62
-15/01/2026;Cooperado 14;Cooperado 28;32.56
-16/01/2026;Cooperado 16;Cooperado 17;35.99
-19/01/2026;Cooperado 6;Cooperado 3;2.98
-20/01/2026;Cooperado 5;Cooperado 27;9.63
-21/01/2026;Cooperado 2;Cooperado 21;26.11
-22/01/2026;Cooperado 10;Cooperado 24;20.07
-23/01/2026;Cooperado 12;Cooperado 30;30.62
-26/01/2026;Cooperado 19;Cooperado 30;18.41
-27/01/2026;Cooperado 23;Cooperado 32;35.87
-28/01/2026;Cooperado 9;Cooperado 14;33.96
-29/01/2026;Cooperado 16;Cooperado 32;39.01
-30/01/2026;Cooperado 29;Cooperado 30;19.51
-02/02/2026;Cooperado 26;Cooperado 21;20.07
-03/02/2026;Cooperado 5;Cooperado 26;15.79
-04/02/2026;Cooperado 2;Cooperado 32;32.03
-05/02/2026;Cooperado 8;Cooperado 19;22.89
-06/02/2026;Cooperado 11;Cooperado 16;35.4
-09/02/2026;Cooperado 13;Cooperado 32;32.02
-10/02/2026;Cooperado 23;Cooperado 4;35.55
-11/02/2026;Cooperado 29;Cooperado 19;21.3
-12/02/2026;Cooperado 18;Cooperado 7;32.82
-13/02/2026;Cooperado 25;Cooperado 7;28.48
-16/02/2026;Cooperado 15;Cooperado 10;21.46
-17/02/2026;Cooperado 31;Cooperado 32;38.93
-18/02/2026;Cooperado 22;Cooperado 6;8.63
-19/02/2026;Cooperado 27;Cooperado 3;8.47
-20/02/2026;Cooperado 9;Cooperado 25;37.73
-23/02/2026;Cooperado 12;Cooperado 25;32.01
-24/02/2026;Cooperado 17;Cooperado 2;17.98
-25/02/2026;Cooperado 14;Cooperado 9;33.96
-26/02/2026;Cooperado 20;Cooperado 6;7.2
-27/02/2026;Cooperado 24;Cooperado 29;19.68
-02/03/2026;Cooperado 31;Cooperado 17;37.67
-03/03/2026;Cooperado 11;Cooperado 16;35.4
-04/03/2026;Cooperado 22;Cooperado 6;8.63
-05/03/2026;Cooperado 27;Cooperado 5;9.63
-06/03/2026;Cooperado 20;Cooperado 24;15.54
-09/03/2026;Cooperado 8;Cooperado 19;22.89
-10/03/2026;Cooperado 13;Cooperado 4;33.36
-11/03/2026;Cooperado 2;Cooperado 22;17.06
-12/03/2026;Cooperado 15;Cooperado 24;17.72
-13/03/2026;Cooperado 29;Cooperado 24;19.68
-16/03/2026;Cooperado 26;Cooperado 27;14.32
-17/03/2026;Cooperado 18;Cooperado 29;30.08
-18/03/2026;Cooperado 10;Cooperado 29;22.58
-19/03/2026;Cooperado 12;Cooperado 7;30.1
-20/03/2026;Cooperado 32;Cooperado 4;34.2
-23/03/2026;Cooperado 21;Cooperado 26;20.07
-24/03/2026;Cooperado 9;Cooperado 12;44.73
-25/03/2026;Cooperado 14;Cooperado 9;33.96
-26/03/2026;Cooperado 23;Cooperado 4;35.55
-27/03/2026;Cooperado 3;Cooperado 6;2.98
-30/03/2026;Cooperado 25;Cooperado 12;32.01
-31/03/2026;Cooperado 28;Cooperado 14;32.56
-01/04/2026;Cooperado 31;Cooperado 16;38.75
-02/04/2026;Cooperado 11;Cooperado 16;35.4
-03/04/2026;Cooperado 18;Cooperado 30;30.29
-06/04/2026;Cooperado 20;Cooperado 3;7.99
-07/04/2026;Cooperado 23;Cooperado 2;31.57
-08/04/2026;Cooperado 28;Cooperado 14;32.56
-09/04/2026;Cooperado 8;Cooperado 25;24.64
-10/04/2026;Cooperado 5;Cooperado 27;9.63
-13/04/2026;Cooperado 22;Cooperado 2;17.06
-14/04/2026;Cooperado 13;Cooperado 11;35.83
-15/04/2026;Cooperado 10;Cooperado 30;23.06
-16/04/2026;Cooperado 7;Cooperado 18;32.82
-17/04/2026;Cooperado 17;Cooperado 13;25.37
-20/04/2026;Cooperado 32;Cooperado 13;32.02
-21/04/2026;Cooperado 21;Cooperado 27;20.21
-22/04/2026;Cooperado 4;Cooperado 13;33.36
-23/04/2026;Cooperado 15;Cooperado 20;12.2
-24/04/2026;Cooperado 9;Cooperado 7;42.18
-27/04/2026;Cooperado 26;Cooperado 6;14.0
-28/04/2026;Cooperado 24;Cooperado 29;19.68
-29/04/2026;Cooperado 12;Cooperado 20;30.35
-30/04/2026;Cooperado 15;Cooperado 17;27.56
-01/05/2026;Cooperado 23;Cooperado 4;35.55
-04/05/2026;Cooperado 11;Cooperado 31;38.66
-05/05/2026;Cooperado 19;Cooperado 29;21.3
-06/05/2026;Cooperado 28;Cooperado 9;35.03
-07/05/2026;Cooperado 15;Cooperado 3;10.5
-08/05/2026;Cooperado 22;Cooperado 6;8.63
-11/05/2026;Cooperado 8;Cooperado 19;22.89
-12/05/2026;Cooperado 2;Cooperado 17;17.98
-13/05/2026;Cooperado 26;Cooperado 27;14.32
-14/05/2026;Cooperado 21;Cooperado 13;31.19
-15/05/2026;Cooperado 25;Cooperado 8;24.64
-18/05/2026;Cooperado 5;Cooperado 24;20.99
-19/05/2026;Cooperado 12;Cooperado 5;37.04
-20/05/2026;Cooperado 30;Cooperado 11;44.91
-21/05/2026;Cooperado 10;Cooperado 32;51.23
-22/05/2026;Cooperado 16;-;35.27
-25/05/2026;Cooperado 7;Cooperado 23;51.86
-26/05/2026;Cooperado 20;-;6.29
-27/05/2026;Cooperado 18;-;30.07
-28/05/2026;Cooperado 28;-;31.21
-29/05/2026;Cooperado 14;-;29.68
-01/06/2026;Cooperado 5;Cooperado 27;9.63
-02/06/2026;Cooperado 10;Cooperado 30;23.06
-03/06/2026;Cooperado 23;Cooperado 4;35.55
-04/06/2026;Cooperado 18;Cooperado 7;32.82
-05/06/2026;Cooperado 22;Cooperado 2;17.06
-08/06/2026;Cooperado 16;Cooperado 32;39.01
-09/06/2026;Cooperado 20;Cooperado 25;25.07
-10/06/2026;Cooperado 14;Cooperado 9;33.96
-11/06/2026;Cooperado 13;Cooperado 12;50.54
-12/06/2026;Cooperado 29;-;18.74
-16/06/2026;Cooperado 28;Cooperado 6;31.89
-17/06/2026;Cooperado 31;Cooperado 11;38.66
-18/06/2026;Cooperado 24;-;15.38
-19/06/2026;Cooperado 8;Cooperado 19;22.89
-22/06/2026;Cooperado 3;-;2.53
-23/06/2026;Cooperado 17;-;17.57
-24/06/2026;Cooperado 21;Cooperado 26;20.07
-25/06/2026;Cooperado 15;-;10.02
+﻿Data;Manhã;Tarde;Extra 0;KM_Estimado
+12/01/2026;Cooperado 1;Cooperado 9;Cooperado 31;22.14
+13/01/2026;Cooperado 2;Cooperado 5;Cooperado 27;43.56
+14/01/2026;Cooperado 3;Cooperado 8;Cooperado 26;33.75
+15/01/2026;Cooperado 7;Cooperado 30;Cooperado 28;32.33
+16/01/2026;Cooperado 14;Cooperado 11;Cooperado 13;36.59
+19/01/2026;Cooperado 12;Cooperado 25;Cooperado 29;37.24
+20/01/2026;Cooperado 17;Cooperado 20;Cooperado 22;42.23
+21/01/2026;Cooperado 4;Cooperado 19;Cooperado 10;47.11
+22/01/2026;Cooperado 6;Cooperado 32;Cooperado 15;33.77
+23/01/2026;Cooperado 24;Cooperado 18;Cooperado 21;56.01
+26/01/2026;Cooperado 16;Cooperado 23;-;25.27
+02/02/2026;Cooperado 1;Cooperado 9;Cooperado 31;22.14
+03/02/2026;Cooperado 12;Cooperado 25;Cooperado 29;37.24
+04/02/2026;Cooperado 20;Cooperado 14;Cooperado 26;27.29
+05/02/2026;Cooperado 4;Cooperado 2;Cooperado 5;38.29
+06/02/2026;Cooperado 32;Cooperado 22;Cooperado 15;15.45
+09/02/2026;Cooperado 3;Cooperado 19;Cooperado 18;35.46
+10/02/2026;Cooperado 16;Cooperado 27;Cooperado 17;36.04
+11/02/2026;Cooperado 23;Cooperado 24;Cooperado 30;22.73
+12/02/2026;Cooperado 21;Cooperado 28;Cooperado 7;33.91
+13/02/2026;Cooperado 6;Cooperado 10;Cooperado 11;40.57
+16/02/2026;Cooperado 8;Cooperado 13;-;37.12
+02/03/2026;Cooperado 1;Cooperado 10;Cooperado 9;22.61
+03/03/2026;Cooperado 8;Cooperado 3;Cooperado 26;34.52
+04/03/2026;Cooperado 13;Cooperado 11;Cooperado 14;36.59
+05/03/2026;Cooperado 2;Cooperado 5;Cooperado 4;37.9
+06/03/2026;Cooperado 7;Cooperado 23;Cooperado 15;17.56
+09/03/2026;Cooperado 22;Cooperado 12;Cooperado 25;18.89
+10/03/2026;Cooperado 20;Cooperado 24;Cooperado 30;22.37
+11/03/2026;Cooperado 27;Cooperado 17;Cooperado 18;38.87
+12/03/2026;Cooperado 28;Cooperado 21;Cooperado 32;39.39
+13/03/2026;Cooperado 31;Cooperado 29;Cooperado 6;41.01
+16/03/2026;Cooperado 16;Cooperado 19;-;31.52
+01/04/2026;Cooperado 1;Cooperado 10;Cooperado 9;22.61
+02/04/2026;Cooperado 2;Cooperado 5;Cooperado 4;37.9
+03/04/2026;Cooperado 3;Cooperado 8;Cooperado 26;33.75
+06/04/2026;Cooperado 7;Cooperado 23;Cooperado 15;17.56
+07/04/2026;Cooperado 11;Cooperado 14;Cooperado 16;30.92
+08/04/2026;Cooperado 22;Cooperado 12;Cooperado 25;18.89
+09/04/2026;Cooperado 13;Cooperado 29;Cooperado 31;40.86
+10/04/2026;Cooperado 20;Cooperado 24;Cooperado 30;22.37
+13/04/2026;Cooperado 27;Cooperado 17;Cooperado 18;38.87
+14/04/2026;Cooperado 28;Cooperado 21;Cooperado 32;39.39
+15/04/2026;Cooperado 6;Cooperado 19;-;54.08
+01/05/2026;Cooperado 1;Cooperado 10;Cooperado 9;22.61
+04/05/2026;Cooperado 2;Cooperado 5;Cooperado 4;37.9
+05/05/2026;Cooperado 3;Cooperado 8;Cooperado 26;33.75
+06/05/2026;Cooperado 7;Cooperado 23;Cooperado 15;17.56
+07/05/2026;Cooperado 11;Cooperado 14;Cooperado 16;30.92
+08/05/2026;Cooperado 22;Cooperado 12;Cooperado 25;18.89
+11/05/2026;Cooperado 13;Cooperado 29;Cooperado 31;40.86
+12/05/2026;Cooperado 20;Cooperado 24;Cooperado 30;22.37
+13/05/2026;Cooperado 27;Cooperado 17;Cooperado 18;38.87
+14/05/2026;Cooperado 28;Cooperado 21;Cooperado 32;39.39
+15/05/2026;Cooperado 6;Cooperado 19;-;54.08
+01/06/2026;Cooperado 1;Cooperado 10;Cooperado 9;22.61
+02/06/2026;Cooperado 2;Cooperado 5;Cooperado 4;37.9
+03/06/2026;Cooperado 3;Cooperado 8;Cooperado 26;33.75
+04/06/2026;Cooperado 7;Cooperado 23;Cooperado 15;17.56
+05/06/2026;Cooperado 11;Cooperado 14;Cooperado 16;30.92
+08/06/2026;Cooperado 22;Cooperado 12;Cooperado 25;18.89
+09/06/2026;Cooperado 13;Cooperado 29;Cooperado 31;40.86
+10/06/2026;Cooperado 20;Cooperado 24;Cooperado 30;22.37
+11/06/2026;Cooperado 27;Cooperado 17;Cooperado 18;38.87
+12/06/2026;Cooperado 28;Cooperado 21;Cooperado 32;39.39
+15/06/2026;Cooperado 6;Cooperado 19;-;54.08

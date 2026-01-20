@@ -1,227 +1,193 @@
 ﻿Data;Ordem;Cooperado
-12/01/2026;Manhã;Cooperado 6
-12/01/2026;Tarde;Cooperado 3
-13/01/2026;Manhã;Cooperado 10
-13/01/2026;Tarde;Cooperado 24
-14/01/2026;Manhã;Cooperado 12
-14/01/2026;Tarde;Cooperado 30
-15/01/2026;Manhã;Cooperado 14
-15/01/2026;Tarde;Cooperado 28
-16/01/2026;Manhã;Cooperado 16
-16/01/2026;Tarde;Cooperado 17
-19/01/2026;Manhã;Cooperado 6
-19/01/2026;Tarde;Cooperado 3
-20/01/2026;Manhã;Cooperado 5
-20/01/2026;Tarde;Cooperado 27
-21/01/2026;Manhã;Cooperado 2
-21/01/2026;Tarde;Cooperado 21
-22/01/2026;Manhã;Cooperado 10
-22/01/2026;Tarde;Cooperado 24
-23/01/2026;Manhã;Cooperado 12
-23/01/2026;Tarde;Cooperado 30
-26/01/2026;Manhã;Cooperado 19
-26/01/2026;Tarde;Cooperado 30
-27/01/2026;Manhã;Cooperado 23
-27/01/2026;Tarde;Cooperado 32
-28/01/2026;Manhã;Cooperado 9
-28/01/2026;Tarde;Cooperado 14
-29/01/2026;Manhã;Cooperado 16
-29/01/2026;Tarde;Cooperado 32
-30/01/2026;Manhã;Cooperado 29
-30/01/2026;Tarde;Cooperado 30
-02/02/2026;Manhã;Cooperado 26
-02/02/2026;Tarde;Cooperado 21
-03/02/2026;Manhã;Cooperado 5
-03/02/2026;Tarde;Cooperado 26
-04/02/2026;Manhã;Cooperado 2
-04/02/2026;Tarde;Cooperado 32
-05/02/2026;Manhã;Cooperado 8
-05/02/2026;Tarde;Cooperado 19
-06/02/2026;Manhã;Cooperado 11
-06/02/2026;Tarde;Cooperado 16
-09/02/2026;Manhã;Cooperado 13
-09/02/2026;Tarde;Cooperado 32
-10/02/2026;Manhã;Cooperado 23
-10/02/2026;Tarde;Cooperado 4
-11/02/2026;Manhã;Cooperado 29
-11/02/2026;Tarde;Cooperado 19
-12/02/2026;Manhã;Cooperado 18
-12/02/2026;Tarde;Cooperado 7
-13/02/2026;Manhã;Cooperado 25
-13/02/2026;Tarde;Cooperado 7
-16/02/2026;Manhã;Cooperado 15
-16/02/2026;Tarde;Cooperado 10
-17/02/2026;Manhã;Cooperado 31
-17/02/2026;Tarde;Cooperado 32
-18/02/2026;Manhã;Cooperado 22
-18/02/2026;Tarde;Cooperado 6
-19/02/2026;Manhã;Cooperado 27
-19/02/2026;Tarde;Cooperado 3
-20/02/2026;Manhã;Cooperado 9
-20/02/2026;Tarde;Cooperado 25
-23/02/2026;Manhã;Cooperado 12
-23/02/2026;Tarde;Cooperado 25
-24/02/2026;Manhã;Cooperado 17
-24/02/2026;Tarde;Cooperado 2
-25/02/2026;Manhã;Cooperado 14
-25/02/2026;Tarde;Cooperado 9
-26/02/2026;Manhã;Cooperado 20
-26/02/2026;Tarde;Cooperado 6
-27/02/2026;Manhã;Cooperado 24
-27/02/2026;Tarde;Cooperado 29
-02/03/2026;Manhã;Cooperado 31
-02/03/2026;Tarde;Cooperado 17
-03/03/2026;Manhã;Cooperado 11
-03/03/2026;Tarde;Cooperado 16
-04/03/2026;Manhã;Cooperado 22
-04/03/2026;Tarde;Cooperado 6
-05/03/2026;Manhã;Cooperado 27
+12/01/2026;Manhã;Cooperado 1
+12/01/2026;Tarde;Cooperado 9
+12/01/2026;Extra 0;Cooperado 31
+13/01/2026;Manhã;Cooperado 2
+13/01/2026;Tarde;Cooperado 5
+13/01/2026;Extra 0;Cooperado 27
+14/01/2026;Manhã;Cooperado 3
+14/01/2026;Tarde;Cooperado 8
+14/01/2026;Extra 0;Cooperado 26
+15/01/2026;Manhã;Cooperado 7
+15/01/2026;Tarde;Cooperado 30
+15/01/2026;Extra 0;Cooperado 28
+16/01/2026;Manhã;Cooperado 14
+16/01/2026;Tarde;Cooperado 11
+16/01/2026;Extra 0;Cooperado 13
+19/01/2026;Manhã;Cooperado 12
+19/01/2026;Tarde;Cooperado 25
+19/01/2026;Extra 0;Cooperado 29
+20/01/2026;Manhã;Cooperado 17
+20/01/2026;Tarde;Cooperado 20
+20/01/2026;Extra 0;Cooperado 22
+21/01/2026;Manhã;Cooperado 4
+21/01/2026;Tarde;Cooperado 19
+21/01/2026;Extra 0;Cooperado 10
+22/01/2026;Manhã;Cooperado 6
+22/01/2026;Tarde;Cooperado 32
+22/01/2026;Extra 0;Cooperado 15
+23/01/2026;Manhã;Cooperado 24
+23/01/2026;Tarde;Cooperado 18
+23/01/2026;Extra 0;Cooperado 21
+26/01/2026;Manhã;Cooperado 16
+26/01/2026;Tarde;Cooperado 23
+02/02/2026;Manhã;Cooperado 1
+02/02/2026;Tarde;Cooperado 9
+02/02/2026;Extra 0;Cooperado 31
+03/02/2026;Manhã;Cooperado 12
+03/02/2026;Tarde;Cooperado 25
+03/02/2026;Extra 0;Cooperado 29
+04/02/2026;Manhã;Cooperado 20
+04/02/2026;Tarde;Cooperado 14
+04/02/2026;Extra 0;Cooperado 26
+05/02/2026;Manhã;Cooperado 4
+05/02/2026;Tarde;Cooperado 2
+05/02/2026;Extra 0;Cooperado 5
+06/02/2026;Manhã;Cooperado 32
+06/02/2026;Tarde;Cooperado 22
+06/02/2026;Extra 0;Cooperado 15
+09/02/2026;Manhã;Cooperado 3
+09/02/2026;Tarde;Cooperado 19
+09/02/2026;Extra 0;Cooperado 18
+10/02/2026;Manhã;Cooperado 16
+10/02/2026;Tarde;Cooperado 27
+10/02/2026;Extra 0;Cooperado 17
+11/02/2026;Manhã;Cooperado 23
+11/02/2026;Tarde;Cooperado 24
+11/02/2026;Extra 0;Cooperado 30
+12/02/2026;Manhã;Cooperado 21
+12/02/2026;Tarde;Cooperado 28
+12/02/2026;Extra 0;Cooperado 7
+13/02/2026;Manhã;Cooperado 6
+13/02/2026;Tarde;Cooperado 10
+13/02/2026;Extra 0;Cooperado 11
+16/02/2026;Manhã;Cooperado 8
+16/02/2026;Tarde;Cooperado 13
+02/03/2026;Manhã;Cooperado 1
+02/03/2026;Tarde;Cooperado 10
+02/03/2026;Extra 0;Cooperado 9
+03/03/2026;Manhã;Cooperado 8
+03/03/2026;Tarde;Cooperado 3
+03/03/2026;Extra 0;Cooperado 26
+04/03/2026;Manhã;Cooperado 13
+04/03/2026;Tarde;Cooperado 11
+04/03/2026;Extra 0;Cooperado 14
+05/03/2026;Manhã;Cooperado 2
 05/03/2026;Tarde;Cooperado 5
-06/03/2026;Manhã;Cooperado 20
-06/03/2026;Tarde;Cooperado 24
-09/03/2026;Manhã;Cooperado 8
-09/03/2026;Tarde;Cooperado 19
-10/03/2026;Manhã;Cooperado 13
-10/03/2026;Tarde;Cooperado 4
-11/03/2026;Manhã;Cooperado 2
-11/03/2026;Tarde;Cooperado 22
-12/03/2026;Manhã;Cooperado 15
-12/03/2026;Tarde;Cooperado 24
-13/03/2026;Manhã;Cooperado 29
-13/03/2026;Tarde;Cooperado 24
-16/03/2026;Manhã;Cooperado 26
-16/03/2026;Tarde;Cooperado 27
-17/03/2026;Manhã;Cooperado 18
-17/03/2026;Tarde;Cooperado 29
-18/03/2026;Manhã;Cooperado 10
-18/03/2026;Tarde;Cooperado 29
-19/03/2026;Manhã;Cooperado 12
-19/03/2026;Tarde;Cooperado 7
-20/03/2026;Manhã;Cooperado 32
-20/03/2026;Tarde;Cooperado 4
-23/03/2026;Manhã;Cooperado 21
-23/03/2026;Tarde;Cooperado 26
-24/03/2026;Manhã;Cooperado 9
-24/03/2026;Tarde;Cooperado 12
-25/03/2026;Manhã;Cooperado 14
-25/03/2026;Tarde;Cooperado 9
-26/03/2026;Manhã;Cooperado 23
-26/03/2026;Tarde;Cooperado 4
-27/03/2026;Manhã;Cooperado 3
-27/03/2026;Tarde;Cooperado 6
-30/03/2026;Manhã;Cooperado 25
-30/03/2026;Tarde;Cooperado 12
-31/03/2026;Manhã;Cooperado 28
-31/03/2026;Tarde;Cooperado 14
-01/04/2026;Manhã;Cooperado 31
-01/04/2026;Tarde;Cooperado 16
-02/04/2026;Manhã;Cooperado 11
-02/04/2026;Tarde;Cooperado 16
-03/04/2026;Manhã;Cooperado 18
-03/04/2026;Tarde;Cooperado 30
-06/04/2026;Manhã;Cooperado 20
-06/04/2026;Tarde;Cooperado 3
-07/04/2026;Manhã;Cooperado 23
-07/04/2026;Tarde;Cooperado 2
-08/04/2026;Manhã;Cooperado 28
-08/04/2026;Tarde;Cooperado 14
-09/04/2026;Manhã;Cooperado 8
-09/04/2026;Tarde;Cooperado 25
-10/04/2026;Manhã;Cooperado 5
-10/04/2026;Tarde;Cooperado 27
-13/04/2026;Manhã;Cooperado 22
-13/04/2026;Tarde;Cooperado 2
-14/04/2026;Manhã;Cooperado 13
-14/04/2026;Tarde;Cooperado 11
-15/04/2026;Manhã;Cooperado 10
-15/04/2026;Tarde;Cooperado 30
-16/04/2026;Manhã;Cooperado 7
-16/04/2026;Tarde;Cooperado 18
-17/04/2026;Manhã;Cooperado 17
-17/04/2026;Tarde;Cooperado 13
-20/04/2026;Manhã;Cooperado 32
-20/04/2026;Tarde;Cooperado 13
-21/04/2026;Manhã;Cooperado 21
-21/04/2026;Tarde;Cooperado 27
-22/04/2026;Manhã;Cooperado 4
-22/04/2026;Tarde;Cooperado 13
-23/04/2026;Manhã;Cooperado 15
-23/04/2026;Tarde;Cooperado 20
-24/04/2026;Manhã;Cooperado 9
-24/04/2026;Tarde;Cooperado 7
-27/04/2026;Manhã;Cooperado 26
-27/04/2026;Tarde;Cooperado 6
-28/04/2026;Manhã;Cooperado 24
-28/04/2026;Tarde;Cooperado 29
-29/04/2026;Manhã;Cooperado 12
-29/04/2026;Tarde;Cooperado 20
-30/04/2026;Manhã;Cooperado 15
-30/04/2026;Tarde;Cooperado 17
-01/05/2026;Manhã;Cooperado 23
-01/05/2026;Tarde;Cooperado 4
-04/05/2026;Manhã;Cooperado 11
-04/05/2026;Tarde;Cooperado 31
-05/05/2026;Manhã;Cooperado 19
-05/05/2026;Tarde;Cooperado 29
-06/05/2026;Manhã;Cooperado 28
-06/05/2026;Tarde;Cooperado 9
-07/05/2026;Manhã;Cooperado 15
-07/05/2026;Tarde;Cooperado 3
+05/03/2026;Extra 0;Cooperado 4
+06/03/2026;Manhã;Cooperado 7
+06/03/2026;Tarde;Cooperado 23
+06/03/2026;Extra 0;Cooperado 15
+09/03/2026;Manhã;Cooperado 22
+09/03/2026;Tarde;Cooperado 12
+09/03/2026;Extra 0;Cooperado 25
+10/03/2026;Manhã;Cooperado 20
+10/03/2026;Tarde;Cooperado 24
+10/03/2026;Extra 0;Cooperado 30
+11/03/2026;Manhã;Cooperado 27
+11/03/2026;Tarde;Cooperado 17
+11/03/2026;Extra 0;Cooperado 18
+12/03/2026;Manhã;Cooperado 28
+12/03/2026;Tarde;Cooperado 21
+12/03/2026;Extra 0;Cooperado 32
+13/03/2026;Manhã;Cooperado 31
+13/03/2026;Tarde;Cooperado 29
+13/03/2026;Extra 0;Cooperado 6
+16/03/2026;Manhã;Cooperado 16
+16/03/2026;Tarde;Cooperado 19
+01/04/2026;Manhã;Cooperado 1
+01/04/2026;Tarde;Cooperado 10
+01/04/2026;Extra 0;Cooperado 9
+02/04/2026;Manhã;Cooperado 2
+02/04/2026;Tarde;Cooperado 5
+02/04/2026;Extra 0;Cooperado 4
+03/04/2026;Manhã;Cooperado 3
+03/04/2026;Tarde;Cooperado 8
+03/04/2026;Extra 0;Cooperado 26
+06/04/2026;Manhã;Cooperado 7
+06/04/2026;Tarde;Cooperado 23
+06/04/2026;Extra 0;Cooperado 15
+07/04/2026;Manhã;Cooperado 11
+07/04/2026;Tarde;Cooperado 14
+07/04/2026;Extra 0;Cooperado 16
+08/04/2026;Manhã;Cooperado 22
+08/04/2026;Tarde;Cooperado 12
+08/04/2026;Extra 0;Cooperado 25
+09/04/2026;Manhã;Cooperado 13
+09/04/2026;Tarde;Cooperado 29
+09/04/2026;Extra 0;Cooperado 31
+10/04/2026;Manhã;Cooperado 20
+10/04/2026;Tarde;Cooperado 24
+10/04/2026;Extra 0;Cooperado 30
+13/04/2026;Manhã;Cooperado 27
+13/04/2026;Tarde;Cooperado 17
+13/04/2026;Extra 0;Cooperado 18
+14/04/2026;Manhã;Cooperado 28
+14/04/2026;Tarde;Cooperado 21
+14/04/2026;Extra 0;Cooperado 32
+15/04/2026;Manhã;Cooperado 6
+15/04/2026;Tarde;Cooperado 19
+01/05/2026;Manhã;Cooperado 1
+01/05/2026;Tarde;Cooperado 10
+01/05/2026;Extra 0;Cooperado 9
+04/05/2026;Manhã;Cooperado 2
+04/05/2026;Tarde;Cooperado 5
+04/05/2026;Extra 0;Cooperado 4
+05/05/2026;Manhã;Cooperado 3
+05/05/2026;Tarde;Cooperado 8
+05/05/2026;Extra 0;Cooperado 26
+06/05/2026;Manhã;Cooperado 7
+06/05/2026;Tarde;Cooperado 23
+06/05/2026;Extra 0;Cooperado 15
+07/05/2026;Manhã;Cooperado 11
+07/05/2026;Tarde;Cooperado 14
+07/05/2026;Extra 0;Cooperado 16
 08/05/2026;Manhã;Cooperado 22
-08/05/2026;Tarde;Cooperado 6
-11/05/2026;Manhã;Cooperado 8
-11/05/2026;Tarde;Cooperado 19
-12/05/2026;Manhã;Cooperado 2
-12/05/2026;Tarde;Cooperado 17
-13/05/2026;Manhã;Cooperado 26
-13/05/2026;Tarde;Cooperado 27
-14/05/2026;Manhã;Cooperado 21
-14/05/2026;Tarde;Cooperado 13
-15/05/2026;Manhã;Cooperado 25
-15/05/2026;Tarde;Cooperado 8
-18/05/2026;Manhã;Cooperado 5
-18/05/2026;Tarde;Cooperado 24
-19/05/2026;Manhã;Cooperado 12
-19/05/2026;Tarde;Cooperado 5
-20/05/2026;Manhã;Cooperado 30
-20/05/2026;Tarde;Cooperado 11
-21/05/2026;Manhã;Cooperado 10
-21/05/2026;Tarde;Cooperado 32
-22/05/2026;Manhã;Cooperado 16
-25/05/2026;Manhã;Cooperado 7
-25/05/2026;Tarde;Cooperado 23
-26/05/2026;Manhã;Cooperado 20
-27/05/2026;Manhã;Cooperado 18
-28/05/2026;Manhã;Cooperado 28
-29/05/2026;Manhã;Cooperado 14
-01/06/2026;Manhã;Cooperado 5
-01/06/2026;Tarde;Cooperado 27
-02/06/2026;Manhã;Cooperado 10
-02/06/2026;Tarde;Cooperado 30
-03/06/2026;Manhã;Cooperado 23
-03/06/2026;Tarde;Cooperado 4
-04/06/2026;Manhã;Cooperado 18
-04/06/2026;Tarde;Cooperado 7
-05/06/2026;Manhã;Cooperado 22
-05/06/2026;Tarde;Cooperado 2
-08/06/2026;Manhã;Cooperado 16
-08/06/2026;Tarde;Cooperado 32
-09/06/2026;Manhã;Cooperado 20
-09/06/2026;Tarde;Cooperado 25
-10/06/2026;Manhã;Cooperado 14
-10/06/2026;Tarde;Cooperado 9
-11/06/2026;Manhã;Cooperado 13
-11/06/2026;Tarde;Cooperado 12
-12/06/2026;Manhã;Cooperado 29
-16/06/2026;Manhã;Cooperado 28
-16/06/2026;Tarde;Cooperado 6
-17/06/2026;Manhã;Cooperado 31
-17/06/2026;Tarde;Cooperado 11
-18/06/2026;Manhã;Cooperado 24
-19/06/2026;Manhã;Cooperado 8
-19/06/2026;Tarde;Cooperado 19
-22/06/2026;Manhã;Cooperado 3
-23/06/2026;Manhã;Cooperado 17
-24/06/2026;Manhã;Cooperado 21
-24/06/2026;Tarde;Cooperado 26
-25/06/2026;Manhã;Cooperado 15
+08/05/2026;Tarde;Cooperado 12
+08/05/2026;Extra 0;Cooperado 25
+11/05/2026;Manhã;Cooperado 13
+11/05/2026;Tarde;Cooperado 29
+11/05/2026;Extra 0;Cooperado 31
+12/05/2026;Manhã;Cooperado 20
+12/05/2026;Tarde;Cooperado 24
+12/05/2026;Extra 0;Cooperado 30
+13/05/2026;Manhã;Cooperado 27
+13/05/2026;Tarde;Cooperado 17
+13/05/2026;Extra 0;Cooperado 18
+14/05/2026;Manhã;Cooperado 28
+14/05/2026;Tarde;Cooperado 21
+14/05/2026;Extra 0;Cooperado 32
+15/05/2026;Manhã;Cooperado 6
+15/05/2026;Tarde;Cooperado 19
+01/06/2026;Manhã;Cooperado 1
+01/06/2026;Tarde;Cooperado 10
+01/06/2026;Extra 0;Cooperado 9
+02/06/2026;Manhã;Cooperado 2
+02/06/2026;Tarde;Cooperado 5
+02/06/2026;Extra 0;Cooperado 4
+03/06/2026;Manhã;Cooperado 3
+03/06/2026;Tarde;Cooperado 8
+03/06/2026;Extra 0;Cooperado 26
+04/06/2026;Manhã;Cooperado 7
+04/06/2026;Tarde;Cooperado 23
+04/06/2026;Extra 0;Cooperado 15
+05/06/2026;Manhã;Cooperado 11
+05/06/2026;Tarde;Cooperado 14
+05/06/2026;Extra 0;Cooperado 16
+08/06/2026;Manhã;Cooperado 22
+08/06/2026;Tarde;Cooperado 12
+08/06/2026;Extra 0;Cooperado 25
+09/06/2026;Manhã;Cooperado 13
+09/06/2026;Tarde;Cooperado 29
+09/06/2026;Extra 0;Cooperado 31
+10/06/2026;Manhã;Cooperado 20
+10/06/2026;Tarde;Cooperado 24
+10/06/2026;Extra 0;Cooperado 30
+11/06/2026;Manhã;Cooperado 27
+11/06/2026;Tarde;Cooperado 17
+11/06/2026;Extra 0;Cooperado 18
+12/06/2026;Manhã;Cooperado 28
+12/06/2026;Tarde;Cooperado 21
+12/06/2026;Extra 0;Cooperado 32
+15/06/2026;Manhã;Cooperado 6
+15/06/2026;Tarde;Cooperado 19
